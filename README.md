@@ -1,2 +1,2 @@
-# Predictive Weather Forecast App
-A responsive weather app that uses live API data and AI-based interpretation for forecasts and queries. It emphasizes a clean and intuitive UI, proper data handling, and proper utilization of raw external data.
+# Advanced Ansible Automation and Configuration Management Guide
+Scale Ansible into a mixed Linux environment where one control node manages multiple distros with different package managers, services, and configuration requirements. Organize machines into groups, target or exclude specific hosts, and build reusable automation that adapts across CentOS Stream 9 / RHEL 9-adjacent, openSUSE Leap, Rocky Linux, Ubuntu, and Debian.
